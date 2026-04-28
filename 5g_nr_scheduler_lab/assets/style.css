@@ -1,0 +1,47 @@
+:root {
+  --bg: #0f1117;
+  --card: #181c24;
+  --text: #e8edf5;
+  --muted: #aab2bf;
+  --accent1: #4ea1ff;
+  --accent2: #8e6bff;
+  --accent3: #2dd4bf;
+}
+
+html, body, [data-testid="stAppViewContainer"] {
+  background: var(--bg);
+  color: var(--text);
+}
+
+[data-testid="stSidebar"] {
+  background: #121620;
+}
+
+.block-container {
+  padding-top: 1.2rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #2a3140;
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.metric-title {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.metric-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--accent1);
+}
+
+.caption-ru {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+}
